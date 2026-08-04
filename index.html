@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Iman Firdaus — Software Engineer & UI/UX Designer portfolio. Specializing in full-stack development, AI integration, and creative design." />
+  <meta name="theme-color" content="#07070b" />
+
+  <title>Iman Firdaus — Software Engineer Portfolio</title>
+
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon-QiMXe-gv-QiMXe-gv-QiMXe-gv-QiMXe-gv.svg" />
+
+  <!-- Preconnect to Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <!-- Main app entry (Vite processes CSS imports from here) -->
+  <script type="module" crossorigin src="./assets/index-DVMuNR_2.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-81JUTmb-.css">
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════
+       § PRELOADER
+       ═══════════════════════════════════════════ -->
+  <div id="preloader" role="status" aria-label="Loading portfolio">
+    <div class="preloader__counter" aria-live="polite">00%</div>
+    <div class="preloader__bar">
+      <div class="preloader__bar-fill"></div>
+    </div>
+    <span class="preloader__label">Initializing Systems</span>
+  </div>
+
+
+  <!-- ═══════════════════════════════════════════
+       § HERO SECTION
+       ═══════════════════════════════════════════ -->
+  <section id="hero-section-clean" aria-label="Hero introduction">
+    <!-- Background video (fallback gradient if video missing) -->
+    <div class="hero__video-wrap">
+      <video
+        class="hero__video"
+        autoplay
+        muted
+        loop
+        playsinline
+        poster=""
+      >
+        <source src="./assets/hero-bg-_pMpDIjd-_pMpDIjd-_pMpDIjd-_pMpDIjd.mp4" type="video/mp4" />
+      </video>
+      <!-- CSS animated gradient fallback -->
+      <div class="hero__video-fallback" aria-hidden="true"></div>
+    </div>
+
+    <!-- Radial overlay -->
+    <div class="hero__overlay" aria-hidden="true"></div>
+
+    <!-- Content -->
+    <div class="hero__content">
+      <div class="hero__badge">
+        <span>PORTFOLIO</span>
+        <span class="hero__badge-sep">|</span>
+        <span>SOFTWARE ENGINEER</span>
+        <span class="hero__badge-sep">|</span>
+        <span>2026</span>
+        <span class="hero__badge-sep">|</span>
+        <span>ARTWORK</span>
+      </div>
+
+      <h1 class="hero__title">IMAN FIRDAUS</h1>
+
+      <p class="hero__subtitle">
+        Crafting digital experiences at the intersection of engineering precision and creative aesthetics.
+      </p>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="hero__scroll-indicator" role="button" tabindex="0" aria-label="Scroll down to explore">
+      <div class="hero__scroll-mouse">
+        <div class="hero__scroll-dot"></div>
+      </div>
+      <span class="hero__scroll-text">Scroll</span>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════
+       § INFINITE MARQUEE
+       ═══════════════════════════════════════════ -->
+  <div id="marquee-section" aria-label="Skills marquee">
+    <div class="marquee__track">
+      <!-- Content duplicated for seamless infinite loop -->
+      <div class="marquee__content">
+        <span class="marquee__item">Software Engineer</span>
+        <span class="marquee__dot" aria-hidden="true"></span>
+        <span class="marquee__item">UI/UX Designer</span>
+        <span class="marquee__dot" aria-hidden="true"></span>
+        <span class="marquee__item">AI Integration</span>
+        <span class="marquee__dot" aria-hidden="true"></span>
+        <span class="marquee__item">Full-Stack Developer</span>
+        <span class="marquee__dot" aria-hidden="true"></span>
+        <span class="marquee__item">Creative Technologist</span>
+        <span class="marquee__dot" aria-hidden="true"></span>
+      </div>
+      <div class="marquee__content" aria-hidden="true">
+        <span class="marquee__item">Software Engineer</span>
+        <span class="marquee__dot"></span>
+        <span class="marquee__item">UI/UX Designer</span>
+        <span class="marquee__dot"></span>
+        <span class="marquee__item">AI Integration</span>
+        <span class="marquee__dot"></span>
+        <span class="marquee__item">Full-Stack Developer</span>
+        <span class="marquee__dot"></span>
+        <span class="marquee__item">Creative Technologist</span>
+        <span class="marquee__dot"></span>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ═══════════════════════════════════════════
+       § "THE ARCHITECT" — Multi-Tab Window Section
+       ═══════════════════════════════════════════ -->
+  <section id="duality-scrapbook-sequence" aria-label="About the architect">
+    <!-- Particle Canvas Background -->
+    <div class="architect__canvas-bg">
+      <canvas id="particles-canvas" aria-hidden="true"></canvas>
+    </div>
+
+    <div class="architect__container">
+      <span class="architect__section-label">// the_architect</span>
+      <h2 class="architect__section-title">Behind the Code</h2>
+
+      <!-- Window Chrome -->
+      <div class="architect__window">
+        <div class="architect__window-header">
+          <div class="architect__window-dots" aria-hidden="true">
+            <span class="architect__window-dot architect__window-dot--red"></span>
+            <span class="architect__window-dot architect__window-dot--yellow"></span>
+            <span class="architect__window-dot architect__window-dot--green"></span>
+          </div>
+          <nav class="architect__tabs" role="tablist" aria-label="Profile sections">
+            <button class="architect__tab active" data-tab="profil" role="tab" aria-selected="true" id="tab-profil">Profil</button>
+            <button class="architect__tab" data-tab="perjalanan" role="tab" aria-selected="false" id="tab-perjalanan">Perjalanan</button>
+            <button class="architect__tab" data-tab="resume" role="tab" aria-selected="false" id="tab-resume">Resume</button>
+          </nav>
+        </div>
+
+        <div class="architect__window-body">
+
+          <!-- ━━━ PANEL: Profil ━━━ -->
+          <div class="architect__panel active" id="panel-profil" role="tabpanel" aria-labelledby="tab-profil">
+
+            <!-- Left: Profile + Skills -->
+            <div class="architect__left">
+              <div class="profile-card">
+                <div class="profile-card__avatar" aria-hidden="true">IF</div>
+                <h3 class="profile-card__name">Iman Firdaus</h3>
+                <p class="profile-card__role">Software Engineer & UI/UX Designer</p>
+                <p class="profile-card__bio">
+                  A versatile engineer with a passion for building products that merge technical excellence with intuitive design. Experienced in full-stack development, AI integration, and creative multimedia.
+                </p>
+              </div>
+
+              <!-- Soft Skills -->
+              <div class="skill-meter">
+                <div class="skill-meter__label">
+                  <span>Problem Solving</span>
+                  <span>92%</span>
+                </div>
+                <div class="skill-meter__bar">
+                  <div class="skill-meter__fill" data-value="92"></div>
+                </div>
+              </div>
+              <div class="skill-meter">
+                <div class="skill-meter__label">
+                  <span>Team Collaboration</span>
+                  <span>88%</span>
+                </div>
+                <div class="skill-meter__bar">
+                  <div class="skill-meter__fill" data-value="88"></div>
+                </div>
+              </div>
+              <div class="skill-meter">
+                <div class="skill-meter__label">
+                  <span>Creative Design</span>
+                  <span>95%</span>
+                </div>
+                <div class="skill-meter__bar">
+                  <div class="skill-meter__fill" data-value="95"></div>
+                </div>
+              </div>
+              <div class="skill-meter">
+                <div class="skill-meter__label">
+                  <span>Communication</span>
+                  <span>85%</span>
+                </div>
+                <div class="skill-meter__bar">
+                  <div class="skill-meter__fill" data-value="85"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right: Floating Stickers -->
+            <div class="architect__right">
+              <!-- ID Card Sticker -->
+              <div class="sticker sticker--id-card" style="--sticker-rotate: -3deg;">
+                <div class="sticker__placeholder">
+                  <div style="display:flex; align-items:center; gap:0.75rem; margin-bottom:0.5rem;">
+                    <div style="width:48px; height:48px; border-radius:50%; background:linear-gradient(135deg, #a855f7, #06b6d4); display:flex; align-items:center; justify-content:center; font-weight:800; font-size:1.2rem;">IF</div>
+                    <div>
+                      <div class="sticker__placeholder-title">Iman Firdaus</div>
+                      <div class="sticker__placeholder-detail">Software Engineer</div>
+                    </div>
+                  </div>
+                  <div class="sticker__placeholder-detail">Matrics ID: S72415</div>
+                  <div class="sticker__placeholder-detail">Status: Active ✓</div>
+                  <div style="margin-top:0.5rem; padding-top:0.5rem; border-top:1px solid rgba(255,255,255,0.06);">
+                    <div class="sticker__placeholder-detail">Kuala Lumpur, Malaysia 🇲🇾</div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Receipt Sticker -->
+              <div class="sticker sticker--receipt" style="--sticker-rotate: 4deg;">
+                <div class="sticker__placeholder" style="font-family:var(--font-mono); font-size:0.7rem;">
+                  <div style="text-align:center; padding-bottom:0.5rem; border-bottom:1px dashed rgba(255,255,255,0.1); margin-bottom:0.5rem;">
+                    <div style="font-weight:700; font-size:0.8rem;">♫ VINYL RECEIPT</div>
+                  </div>
+                  <div class="sticker__placeholder-detail">Track: "Midnight Code"</div>
+                  <div class="sticker__placeholder-detail">Artist: Iman Firdaus</div>
+                  <div class="sticker__placeholder-detail">Genre: Lo-fi Beats</div>
+                  <div class="sticker__placeholder-detail">Duration: ∞</div>
+                  <div style="text-align:center; margin-top:0.5rem; padding-top:0.5rem; border-top:1px dashed rgba(255,255,255,0.1);">
+                    <div class="sticker__placeholder-detail">█▌▌█▐█▌▌█▐▌▌</div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Sparkle -->
+              <img class="sticker sticker--sparkle" src="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2080%2080'%3e%3cdefs%3e%3clinearGradient%20id='sp'%20x1='0'%20y1='0'%20x2='1'%20y2='1'%3e%3cstop%20offset='0%25'%20stop-color='%23fbbf24'/%3e%3cstop%20offset='100%25'%20stop-color='%23f59e0b'/%3e%3c/linearGradient%3e%3c/defs%3e%3cg%20transform='translate(40,40)'%3e%3cpolygon%20points='0,-35%208,-11%2035,-11%2014,4%2022,28%200,14%20-22,28%20-14,4%20-35,-11%20-8,-11'%20fill='url(%23sp)'/%3e%3ccircle%20r='8'%20fill='%23fff'%20opacity='0.9'/%3e%3c/g%3e%3c/svg%3e" alt="" aria-hidden="true" style="--sticker-rotate: 0deg;" />
+
+              <!-- Stamp -->
+              <img class="sticker sticker--stamp" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTIwIj4KICA8Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI1NSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjJjNTVlIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1kYXNoYXJyYXk9IjgsNCIvPgogIDxjaXJjbGUgY3g9IjYwIiBjeT0iNjAiIHI9IjQyIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMmM1NWUiIHN0cm9rZS13aWR0aD0iMS41IiBvcGFjaXR5PSIwLjQiLz4KICA8dGV4dCB4PSI2MCIgeT0iNTAiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzIyYzU1ZSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgbGV0dGVyLXNwYWNpbmc9IjIiPlZFUklGSUVEPC90ZXh0PgogIDx0ZXh0IHg9IjYwIiB5PSI2OCIgZm9udC1mYW1pbHk9InN5c3RlbS11aSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjgiIGZpbGw9IiMyMmM1NWUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIG9wYWNpdHk9IjAuNyI+4pyTIEFVVEhFTlRJQzwvdGV4dD4KICA8cGF0aCBkPSJNNjAgODAgTDU1IDkwIEw2MCA4NyBMNjUgOTAgWiIgZmlsbD0iIzIyYzU1ZSIgb3BhY2l0eT0iMC42Ii8+Cjwvc3ZnPgo=" alt="" aria-hidden="true" style="--sticker-rotate: 0deg;" />
+            </div>
+
+          </div><!-- /panel-profil -->
+
+
+          <!-- ━━━ PANEL: Perjalanan (Journey) ━━━ -->
+          <div class="architect__panel" id="panel-perjalanan" role="tabpanel" aria-labelledby="tab-perjalanan">
+
+            <div class="architect__left">
+              <div class="journey-card">
+                <span class="journey-card__year">2024 — Present</span>
+                <h4 class="journey-card__title">Freelance Software Engineer</h4>
+                <p class="journey-card__desc">Building full-stack web applications and mobile solutions for startups and SMBs across Southeast Asia. Specializing in Laravel, React, and Flutter.</p>
+              </div>
+              <div class="journey-card">
+                <span class="journey-card__year">2023 — 2024</span>
+                <h4 class="journey-card__title">UI/UX Design Lead</h4>
+                <p class="journey-card__desc">Led design systems for 5+ client projects at a creative studio, improving user engagement by 40% through research-driven design iterations.</p>
+              </div>
+              <div class="journey-card">
+                <span class="journey-card__year">2022 — 2023</span>
+                <h4 class="journey-card__title">Junior Developer</h4>
+                <p class="journey-card__desc">Built internal automation tools with Laravel & Vue.js at a tech startup, reducing manual workflows by 60%.</p>
+              </div>
+              <div class="journey-card">
+                <span class="journey-card__year">2020 — 2022</span>
+                <h4 class="journey-card__title">Self-Taught Developer</h4>
+                <p class="journey-card__desc">Embarked on a self-learning journey through online courses, open-source contributions, and personal projects. Built 10+ projects from scratch.</p>
+              </div>
+            </div>
+
+            <div class="architect__right">
+              <!-- Software/Tool Logo Grid -->
+              <div class="software-grid">
+                <div class="software-grid__item">
+                  <img class="software-grid__icon" src="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3e%3crect%20width='64'%20height='64'%20rx='14'%20fill='%231e1e2e'/%3e%3cg%20transform='translate(18,12)'%3e%3crect%20x='0'%20y='0'%20width='14'%20height='14'%20rx='7'%20fill='%23f24e1e'/%3e%3crect%20x='14'%20y='0'%20width='14'%20height='14'%20rx='7'%20fill='%23ff7262'/%3e%3crect%20x='0'%20y='14'%20width='14'%20height='14'%20rx='7'%20fill='%23a259ff'/%3e%3ccircle%20cx='21'%20cy='21'%20r='7'%20fill='%231abcfe'/%3e%3crect%20x='0'%20y='28'%20width='14'%20height='14'%20rx='7'%20fill='%230acf83'/%3e%3c/g%3e%3c/svg%3e" alt="Figma" loading="lazy" />
+                  <span class="software-grid__name">Figma</span>
+                </div>
+                <div class="software-grid__item">
+                  <img class="software-grid__icon" src="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3e%3crect%20width='64'%20height='64'%20rx='14'%20fill='%231e1e2e'/%3e%3cg%20transform='translate(16,12)'%3e%3cpolygon%20points='16,0%2032,16%2024,16%208,32%2016,32%200,48%208,48%2024,32%2016,32%2032,16'%20fill='%2302569B'/%3e%3cpolygon%20points='16,32%2024,32%2032,40%2024,48%2016,40'%20fill='%2345D1FD'%20opacity='0.8'/%3e%3c/g%3e%3c/svg%3e" alt="Flutter" loading="lazy" />
+                  <span class="software-grid__name">Flutter</span>
+                </div>
+                <div class="software-grid__item">
+                  <img class="software-grid__icon" src="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3e%3crect%20width='64'%20height='64'%20rx='14'%20fill='%231e1e2e'/%3e%3cg%20transform='translate(32,32)'%3e%3cellipse%20rx='18'%20ry='7'%20fill='none'%20stroke='%2361dafb'%20stroke-width='1.5'/%3e%3cellipse%20rx='18'%20ry='7'%20fill='none'%20stroke='%2361dafb'%20stroke-width='1.5'%20transform='rotate(60)'/%3e%3cellipse%20rx='18'%20ry='7'%20fill='none'%20stroke='%2361dafb'%20stroke-width='1.5'%20transform='rotate(120)'/%3e%3ccircle%20r='3.5'%20fill='%2361dafb'/%3e%3c/g%3e%3c/svg%3e" alt="React" loading="lazy" />
+                  <span class="software-grid__name">React</span>
+                </div>
+                <div class="software-grid__item">
+                  <img class="software-grid__icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMxZTFlMmUiLz48cmVjdCB4PSIxNCIgeT0iMTQiIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgcng9IjQiIGZpbGw9IiNmN2RmMWUiLz48dGV4dCB4PSI0MCIgeT0iNDMiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMiIgZm9udC13ZWlnaHQ9IjgwMCIgZmlsbD0iIzFlMWUyZSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+SlM8L3RleHQ+PC9zdmc+Cg==" alt="JavaScript" loading="lazy" />
+                  <span class="software-grid__name">JavaScript</span>
+                </div>
+                <div class="software-grid__item">
+                  <img class="software-grid__icon" src="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3e%3crect%20width='64'%20height='64'%20rx='14'%20fill='%231e1e2e'/%3e%3cg%20transform='translate(14,12)'%3e%3cpath%20d='M28,4%20L28,36%20L8,20%20Z'%20fill='%23007ACC'%20opacity='0.9'/%3e%3cpath%20d='M0,12%20L8,20%20L0,28%20L4,30%20L12,22%20L4,14%20Z'%20fill='%23007ACC'/%3e%3crect%20x='28'%20y='2'%20width='8'%20height='36'%20rx='2'%20fill='%23007ACC'%20opacity='0.7'/%3e%3c/g%3e%3c/svg%3e" alt="VS Code" loading="lazy" />
+                  <span class="software-grid__name">VS Code</span>
+                </div>
+                <div class="software-grid__item">
+                  <img class="software-grid__icon" src="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3e%3crect%20width='64'%20height='64'%20rx='14'%20fill='%231e1e2e'/%3e%3cg%20transform='translate(16,14)'%3e%3cpath%20d='M16,0%20C8,0%202,4%202,10%20L2,16%20L16,16%20L16,18%20L0,18%20C0,18%20-2,28%208,32%20L12,32%20L12,26%20C12,22%2016,20%2016,20%20L24,20%20C28,20%2030,16%2030,16%20L30,10%20C30,4%2024,0%2016,0Z'%20fill='%233776AB'/%3e%3cpath%20d='M16,36%20C24,36%2030,32%2030,26%20L30,20%20L16,20%20L16,18%20L32,18%20C32,18%2034,8%2024,4%20L20,4%20L20,10%20C20,14%2016,16%2016,16%20L8,16%20C4,16%202,20%202,20%20L2,26%20C2,32%208,36%2016,36Z'%20fill='%23FFD43B'/%3e%3ccircle%20cx='10'%20cy='8'%20r='2.5'%20fill='%23fff'%20opacity='0.8'/%3e%3ccircle%20cx='22'%20cy='28'%20r='2.5'%20fill='%23fff'%20opacity='0.8'/%3e%3c/g%3e%3c/svg%3e" alt="Python" loading="lazy" />
+                  <span class="software-grid__name">Python</span>
+                </div>
+                <div class="software-grid__item">
+                  <img class="software-grid__icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMxZTFlMmUiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNiwxMikiPjxwYXRoIGQ9Ik00LDggTDE2LDAgTDI4LDggTDI4LDI0IEwxNiwzMiBMNCwyNFoiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0ZGMkQyMCIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48cGF0aCBkPSJNNCw4IEwxNiwxNiBMMjgsOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRkYyRDIwIiBzdHJva2Utd2lkdGg9IjIuNSIvPjxsaW5lIHgxPSIxNiIgeTE9IjE2IiB4Mj0iMTYiIHkyPSIzMiIgc3Ryb2tlPSIjRkYyRDIwIiBzdHJva2Utd2lkdGg9IjIuNSIvPjx0ZXh0IHg9IjE2IiB5PSI0NiIgZm9udC1mYW1pbHk9InN5c3RlbS11aSIgZm9udC1zaXplPSI4IiBmaWxsPSIjRkYyRDIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXdlaWdodD0iNzAwIj5MQVJBVkVMPC90ZXh0PjwvZz48L3N2Zz4K" alt="Laravel" loading="lazy" />
+                  <span class="software-grid__name">Laravel</span>
+                </div>
+                <div class="software-grid__item">
+                  <img class="software-grid__icon" src="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3e%3crect%20width='64'%20height='64'%20rx='14'%20fill='%231e1e2e'/%3e%3cg%20transform='translate(10,18)'%3e%3cellipse%20cx='22'%20cy='4'%20rx='20'%20ry='4'%20fill='none'%20stroke='%2300758F'%20stroke-width='2'/%3e%3cpath%20d='M2,4%20L2,24%20C2,26.2%2010.9,28%2022,28%20C33.1,28%2042,26.2%2042,24%20L42,4'%20fill='none'%20stroke='%2300758F'%20stroke-width='2'/%3e%3cellipse%20cx='22'%20cy='14'%20rx='20'%20ry='4'%20fill='none'%20stroke='%2300758F'%20stroke-width='1.5'%20opacity='0.5'/%3e%3cellipse%20cx='22'%20cy='24'%20rx='20'%20ry='4'%20fill='none'%20stroke='%23F29111'%20stroke-width='1.5'%20opacity='0.6'/%3e%3c/g%3e%3c/svg%3e" alt="MySQL" loading="lazy" />
+                  <span class="software-grid__name">MySQL</span>
+                </div>
+                <div class="software-grid__item">
+                  <img class="software-grid__icon" src="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3e%3crect%20width='64'%20height='64'%20rx='14'%20fill='%231e1e2e'/%3e%3cpath%20d='M32,12%20C21,12%2012,21%2012,32%20C12,40.8%2017.7,48.3%2025.5,50.8%20C26.5,51%2026.9,50.4%2026.9,49.8%20L26.9,46.8%20C21.5,47.9%2020.3,44.5%2020.3,44.5%20C19.4,42.5%2018.1,41.8%2018.1,41.8%20C16.3,40.6%2018.2,40.6%2018.2,40.6%20C20.2,40.8%2021.2,42.7%2021.2,42.7%20C23,45.7%2025.8,44.8%2027,44.2%20C27.2,42.9%2027.7,42%2028.3,41.5%20C24,41%2019.5,39.3%2019.5,31.5%20C19.5,29.6%2020.2,28%2021.3,26.8%20C21.1,26.3%2020.3,24.4%2021.5,22%20C21.5,22%2023.2,21.4%2026.9,23.7%20C28.5,23.2%2030.3,23%2032,23%20C33.7,23%2035.5,23.2%2037.1,23.7%20C40.8,21.4%2042.5,22%2042.5,22%20C43.7,24.4%2042.9,26.3%2042.7,26.8%20C43.8,28%2044.5,29.6%2044.5,31.5%20C44.5,39.3%2040,41%2035.7,41.5%20C36.4,42.1%2037.1,43.2%2037.1,44.9%20L37.1,49.8%20C37.1,50.4%2037.5,51%2038.5,50.8%20C46.3,48.3%2052,40.8%2052,32%20C52,21%2043,12%2032,12Z'%20fill='%23e6edf3'/%3e%3c/svg%3e" alt="GitHub" loading="lazy" />
+                  <span class="software-grid__name">GitHub</span>
+                </div>
+                <div class="software-grid__item">
+                  <img class="software-grid__icon" src="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3e%3crect%20width='64'%20height='64'%20rx='14'%20fill='%231e1e2e'/%3e%3cg%20transform='translate(10,18)'%3e%3cellipse%20cx='28'%20cy='16'%20rx='14'%20ry='10'%20fill='none'%20stroke='%23EA7600'%20stroke-width='2.5'/%3e%3ccircle%20cx='30'%20cy='16'%20r='4'%20fill='%23EA7600'%20opacity='0.6'/%3e%3cpath%20d='M4,18%20L20,8'%20stroke='%23EA7600'%20stroke-width='2.5'%20stroke-linecap='round'/%3e%3ccircle%20cx='4'%20cy='18'%20r='3'%20fill='%23EA7600'/%3e%3c/g%3e%3c/svg%3e" alt="Blender" loading="lazy" />
+                  <span class="software-grid__name">Blender</span>
+                </div>
+                <div class="software-grid__item">
+                  <img class="software-grid__icon" src="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3e%3crect%20width='64'%20height='64'%20rx='14'%20fill='%231e1e2e'/%3e%3cg%20transform='translate(14,14)'%3e%3crect%20x='0'%20y='0'%20width='36'%20height='36'%20rx='8'%20fill='none'%20stroke='%23fff'%20stroke-width='2'/%3e%3cpolygon%20points='14,8%2028,18%2014,28'%20fill='%23fff'/%3e%3crect%20x='4'%20y='30'%20width='28'%20height='3'%20rx='1.5'%20fill='%2300E5FF'%20opacity='0.7'/%3e%3c/g%3e%3c/svg%3e" alt="CapCut" loading="lazy" />
+                  <span class="software-grid__name">CapCut</span>
+                </div>
+                <div class="software-grid__item">
+                  <img class="software-grid__icon" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMxZTFlMmUiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNCwxNCkiPjxyZWN0IHg9IjQiIHk9IjAiIHdpZHRoPSIyOCIgaGVpZ2h0PSIzNiIgcng9IjQiIGZpbGw9IiNEMjQ3MjYiIG9wYWNpdHk9IjAuMyIvPjxyZWN0IHg9IjAiIHk9IjYiIHdpZHRoPSIyMiIgaGVpZ2h0PSIyNCIgcng9IjMiIGZpbGw9IiNEMjQ3MjYiLz48dGV4dCB4PSIxMSIgeT0iMjMiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWkiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI4MDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlA8L3RleHQ+PC9nPjwvc3ZnPgo=" alt="PowerPoint" loading="lazy" />
+                  <span class="software-grid__name">PowerPoint</span>
+                </div>
+              </div>
+            </div>
+
+          </div><!-- /panel-perjalanan -->
+
+
+          <!-- ━━━ PANEL: Resume ━━━ -->
+          <div class="architect__panel" id="panel-resume" role="tabpanel" aria-labelledby="tab-resume">
+
+            <div class="architect__left">
+              <div class="resume-grid">
+                <div class="resume-block">
+                  <h4 class="resume-block__title">Education</h4>
+                  <div class="resume-block__item">
+                    <div class="resume-block__item-title">Computer Science</div>
+                    <div class="resume-block__item-meta">Universiti Malaysia Terengganu • 2024 — 2026</div>
+                    <p class="resume-block__item-desc">Focus on software engineering, algorithms, and human-computer interaction.</p>
+                  </div>
+                </div>
+                <div class="resume-block">
+                  <h4 class="resume-block__title">Certifications</h4>
+                  <div class="resume-block__item">
+                    <div class="resume-block__item-title">AWS Cloud Practitioner</div>
+                    <div class="resume-block__item-meta">Amazon Web Services • 2024</div>
+                  </div>
+                  <div class="resume-block__item">
+                    <div class="resume-block__item-title">Meta Frontend Developer</div>
+                    <div class="resume-block__item-meta">Meta (Coursera) • 2023</div>
+                  </div>
+                  <div class="resume-block__item">
+                    <div class="resume-block__item-title">Google UX Design</div>
+                    <div class="resume-block__item-meta">Google (Coursera) • 2023</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="resume-block" style="margin-top: var(--sp-6);">
+                <h4 class="resume-block__title">Languages</h4>
+                <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                  <span style="padding: 0.35rem 0.85rem; border-radius: var(--radius-full); border: var(--border-subtle); font-size: var(--fs-sm); color: var(--clr-text-secondary);">Bahasa Melayu — Native</span>
+                  <span style="padding: 0.35rem 0.85rem; border-radius: var(--radius-full); border: var(--border-subtle); font-size: var(--fs-sm); color: var(--clr-text-secondary);">English — Professional</span>
+                  <span style="padding: 0.35rem 0.85rem; border-radius: var(--radius-full); border: var(--border-subtle); font-size: var(--fs-sm); color: var(--clr-text-secondary);">Japanese — Basic</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="architect__right">
+              <div class="sticker sticker--id-card" style="--sticker-rotate: -2deg;">
+                <div class="sticker__placeholder" style="text-align: center; padding: 2rem;">
+                  <div style="font-size: 2.5rem; margin-bottom: 0.5rem;">📄</div>
+                  <div class="sticker__placeholder-title">Download CV</div>
+                  <div class="sticker__placeholder-detail" style="margin-top: 0.5rem;">PDF • Last updated July 2026</div>
+                  <button style="margin-top: 1rem; padding: 0.5rem 1.5rem; border-radius: var(--radius-full); background: var(--gradient-primary); color: #fff; font-size: var(--fs-sm); font-weight: 600; cursor: pointer;">
+                    Download
+                  </button>
+                </div>
+              </div>
+            </div>
+
+          </div><!-- /panel-resume -->
+
+        </div><!-- /window-body -->
+      </div><!-- /architect__window -->
+    </div><!-- /architect__container -->
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════
+       § AI TERMINAL
+       ═══════════════════════════════════════════ -->
+  <section id="ai-terminal-section" aria-label="AI Terminal evaluator">
+    <span class="terminal__header-label">// ai_evaluator</span>
+    <h2 class="terminal__header-title">Ask the Terminal</h2>
+
+    <div class="terminal__window">
+      <div class="terminal__titlebar">
+        <div class="terminal__dots" aria-hidden="true">
+          <span class="terminal__dot terminal__dot--red"></span>
+          <span class="terminal__dot terminal__dot--yellow"></span>
+          <span class="terminal__dot terminal__dot--green"></span>
+        </div>
+        <span class="terminal__title-text">iman@portfolio — zsh — 80×24</span>
+      </div>
+
+      <div class="terminal__body" role="log" aria-live="polite" aria-label="Terminal output">
+        <div id="terminal-output" class="terminal__output"></div>
+      </div>
+
+      <div class="terminal__input-line">
+        <span class="terminal__input-prompt" aria-hidden="true">iman@portfolio:~$</span>
+        <input
+          type="text"
+          class="terminal__input"
+          id="terminal-input"
+          placeholder="Type a command... (try 'help')"
+          autocomplete="off"
+          spellcheck="false"
+          aria-label="Terminal command input"
+        />
+      </div>
+    </div>
+  </section>
+
+
+
+
+  <!-- ═══════════════════════════════════════════
+       § FOOTER
+       ═══════════════════════════════════════════ -->
+  <footer id="site-footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <span class="footer__logo" aria-hidden="true">IF</span>
+        <span class="footer__name">Iman Firdaus</span>
+      </div>
+      <span class="footer__copy">© 2026 Iman Firdaus. Crafted with precision & passion.</span>
+      <nav class="footer__links" aria-label="Social links">
+        <a class="footer__link" href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a class="footer__link" href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a class="footer__link" href="https://twitter.com" target="_blank" rel="noopener noreferrer">Twitter</a>
+      </nav>
+    </div>
+  </footer>
+
+</body>
+</html>
+
+
+</body>
+</html>

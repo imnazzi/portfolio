@@ -1,0 +1,19 @@
+{
+  "name": "davinci-portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Iman Firdaus — Dark-themed developer portfolio with GSAP, Lenis & Canvas particles",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && cp -R dist/* .",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "gsap": "^3.12.7",
+    "lenis": "^1.1.18"
+  },
+  "devDependencies": {
+    "vite": "^6.3.5"
+  }
+}
